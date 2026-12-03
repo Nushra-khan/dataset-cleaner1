@@ -2,8 +2,8 @@
 
 🌐 **Live Demo:** https://dataset-cleaner1.vercel.app/
 
-> Upload a raw CSV → auto-clean → download ML-ready data + cleaning report.
-
+> Upload a raw CSV → auto-clean → download ML-ready data + cleaning report. 
+---------------
 ---------
 
 ## What It Does
